@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore Nova Shop product details, specifications, and verified customer reviews."><title>Product | Nova Shop</title><link rel="stylesheet" href="styles.css"></head>
+<body class="page-product">
+  <a class="skip-link" href="#main">Skip to content</a><div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <header class="site-header">
+    <a href="index.html" class="brand"><span>NOVA</span><small>Goods for motion</small></a>
+    <nav class="site-nav" aria-label="Primary navigation"><button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button><ul class="nav-list"><li><a href="index.html#products">Shop</a></li><li><a href="index.html#best-sellers">Best sellers</a></li><li><a href="index.html#story">Our standard</a></li></ul></nav>
+    <div class="header-actions"><button id="auth-toggle" class="text-button" type="button">Sign in</button><button id="cart-toggle" class="cart-button" type="button">Bag <span id="cart-count">0</span></button></div>
+  </header>
+  <main id="main" class="product-page">
+    <section class="product-detail-panel">
+      <div class="detail-gallery"><div class="detail-image-wrap"><img id="detail-main-image" src="" alt=""></div></div>
+      <div class="detail-copy">
+        <nav class="breadcrumb-row" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="index.html#products">Shop</a><span>/</span><span id="detail-category"></span></nav>
+        <div class="detail-header"><span class="product-pill" id="detail-badge"></span><h1 id="detail-name">Product</h1><p id="detail-tagline"></p></div>
+        <div class="detail-stat-row"><div><span class="product-rating" id="detail-rating"></span> <span id="detail-review-count"></span></div><span id="stock-badge" class="stock-badge"></span></div>
+        <p id="detail-description" class="product-description"></p><div id="detail-features"></div>
+        <div class="detail-price-row"><span class="product-price" id="detail-price"></span><span id="detail-delivery"></span></div>
+        <div class="detail-actions"><button id="detail-add-cart" class="btn btn-primary btn-full" type="button">Add to bag</button><button id="detail-buy-now" class="btn btn-secondary btn-full" type="button">Buy now</button><button id="detail-wishlist" class="text-button" type="button">Save to wishlist</button></div>
+        <div id="detail-stock-message" class="stock-message"></div><div class="shipping-panel"><h3>Delivery and returns</h3><p id="detail-shipping-info"></p></div>
+        <div class="shipping-panel"><h3>Product specifications</h3><dl id="product-specs" class="totals"></dl></div>
+      </div>
+    </section>
+    <section class="review-section">
+      <div class="section-heading"><div><p class="eyebrow">From the community</p><h2>Customer reviews</h2></div><label>Filter rating<select id="review-filter"><option value="all">All reviews</option><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></label></div>
+      <div class="review-panel">
+        <div><h3>Rating breakdown</h3><div id="rating-breakdown" class="rating-breakdown"></div>
+          <form id="review-form" class="review-form"><h3>Share your experience</h3><label>Review title<input name="title" required maxlength="80" placeholder="What stood out?"></label><label>Rating<select name="rating" required><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></label><label>Your review<textarea name="message" required minlength="20" maxlength="800" placeholder="Fit, quality, comfort, and how you use it"></textarea></label><button class="btn btn-primary" type="submit">Submit review</button></form>
+        </div>
+        <div id="product-review-grid" class="testimonial-grid"></div>
+      </div>
+    </section>
+    <section class="recommendation-section"><div class="section-heading"><div><p class="eyebrow">Complete the rotation</p><h2>You may also like</h2></div></div><div id="also-bought-grid" class="product-grid"></div></section>
+  </main>
+  <aside id="cart-drawer" class="cart-drawer hidden" aria-hidden="true"><div class="cart-drawer-panel"><div class="drawer-header"><div><p class="eyebrow">Your selection</p><h2>Shopping bag</h2></div><button id="drawer-close" class="icon-button" type="button" aria-label="Close shopping bag">×</button></div><div id="drawer-items" class="drawer-items"></div><div class="drawer-summary"><div><span>Subtotal</span><strong id="drawer-total">$0.00</strong></div><p>Taxes calculated at checkout. Free shipping over $75.</p></div><button id="drawer-checkout" class="btn btn-primary btn-full" type="button">Checkout securely</button></div></aside>
+  <div id="quick-view-modal" class="overlay hidden" aria-hidden="true" role="dialog" aria-modal="true"></div>
+  <script src="script.js"></script>
+</body></html>

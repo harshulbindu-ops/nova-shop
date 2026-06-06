@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nova Shop creates considered apparel, footwear, and carry goods for everyday movement.">
+  <title>Nova Shop | Built for everyday motion</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <div class="announcement">Free US shipping over $75 <span>·</span> 30-day returns</div>
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Nova Shop home"><span>NOVA</span><small>Goods for motion</small></a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <ul class="nav-list">
+        <li><a href="#products">Shop</a></li><li><a href="#best-sellers">Best sellers</a></li>
+        <li><a href="#new-arrivals">New arrivals</a></li><li><a href="#story">Our standard</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button id="auth-toggle" class="text-button" type="button">Sign in</button>
+      <button id="cart-toggle" class="cart-button" type="button" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Spring / Summer 2026</p>
+        <h1>Made to move.<br>Designed to last.</h1>
+        <p class="hero-lede">Considered essentials for workdays, weekends, and every mile between. Better materials, quieter details, no disposable trends.</p>
+        <div class="hero-actions"><a href="#products" class="btn btn-primary">Shop the collection</a><a href="#story" class="btn btn-secondary">Why Nova</a></div>
+        <div class="hero-proof"><span><strong>4.8/5</strong> from 1,000+ customers</span><span><strong>30 days</strong> easy returns</span></div>
+      </div>
+      <a class="hero-visual" href="product.html?productId=2">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1400&q=90" alt="Red Aero Knit Runner sneaker">
+        <span class="hero-product"><small>Most wanted</small><strong>Aero Knit Runner</strong><span>$118</span></span>
+      </a>
+    </section>
+
+    <section id="categories" class="section-block">
+      <div class="section-heading"><div><p class="eyebrow">Find your pace</p><h2>Shop by category</h2></div><p>Focused collections. Fewer, better choices.</p></div>
+      <div class="category-grid">
+        <button class="category-card category-apparel" data-category="apparel" type="button"><span>01</span><strong>Apparel</strong><small>Structured comfort for daily wear</small></button>
+        <button class="category-card category-footwear" data-category="footwear" type="button"><span>02</span><strong>Footwear</strong><small>Responsive support from city to trail</small></button>
+        <button class="category-card category-accessories" data-category="accessories" type="button"><span>03</span><strong>Accessories</strong><small>Purposeful carry and finishing pieces</small></button>
+      </div>
+    </section>
+
+    <section id="products" class="section-block catalog-section">
+      <div class="section-heading"><div><p class="eyebrow">The collection</p><h2>Built for the everyday</h2></div><span id="result-count" class="result-count">8 products</span></div>
+      <div class="search-bar">
+        <div class="search-wrap"><label class="sr-only" for="search-input">Search products</label><input id="search-input" type="search" placeholder="Search products, features, or categories" autocomplete="off"><div id="search-suggestions" class="search-suggestions hidden"></div></div>
+        <label><span>Category</span><select id="category-filter"><option value="all">All categories</option><option value="apparel">Apparel</option><option value="footwear">Footwear</option><option value="accessories">Accessories</option></select></label>
+        <label><span>Price</span><select id="price-filter"><option value="999">Any price</option><option value="50">Under $50</option><option value="100">Under $100</option><option value="150">Under $150</option></select></label>
+        <label><span>Rating</span><select id="rating-filter"><option value="0">Any rating</option><option value="4.5">4.5 and up</option><option value="4.8">4.8 and up</option></select></label>
+        <label><span>Sort</span><select id="sort-filter"><option value="featured">Featured</option><option value="newest">Newest</option><option value="rating">Top rated</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <section id="best-sellers" class="section-block"><div class="section-heading"><div><p class="eyebrow">Customer favorites</p><h2>Proven best sellers</h2></div><p>Ranked by sales, reviews, rating, and current demand.</p></div><div id="best-seller-grid" class="product-grid"></div></section>
+
+    <section id="story" class="story-section">
+      <div><p class="eyebrow">The Nova standard</p><h2>Less noise.<br>More intention.</h2></div>
+      <div class="story-points">
+        <article><span>01</span><h3>Materials that earn their place</h3><p>We prioritize durable, lower-impact fabrics and test them against real daily use.</p></article>
+        <article><span>02</span><h3>Details with a reason</h3><p>Every pocket, seam, and finish has a job. Nothing exists just to look technical.</p></article>
+        <article><span>03</span><h3>Support after checkout</h3><p>Clear delivery updates, 30-day returns, and people who answer when you need help.</p></article>
+      </div>
+    </section>
+
+    <section id="new-arrivals" class="section-block"><div class="section-heading"><div><p class="eyebrow">Just landed</p><h2>New arrivals</h2></div><a href="#products">Shop all products</a></div><div id="new-arrivals-grid" class="product-grid"></div></section>
+    <section id="trending" class="section-block"><div class="section-heading"><div><p class="eyebrow">Right now</p><h2>Trending at Nova</h2></div></div><div id="trending-grid" class="product-grid"></div></section>
+    <section id="recently-viewed-section" class="section-block hidden"><div class="section-heading"><div><p class="eyebrow">Pick up where you left off</p><h2>Recently viewed</h2></div></div><div id="recently-viewed-grid" class="product-grid"></div></section>
+
+    <section class="social-proof">
+      <div class="quote-mark">“</div><blockquote>Nova gets the difficult part right: these pieces feel distinctive without trying too hard, and they hold up to an actual week.</blockquote>
+      <div><strong>Elena R.</strong><span>Verified customer · New York</span></div>
+    </section>
+    <section class="newsletter"><div><p class="eyebrow">The Nova dispatch</p><h2>New releases, useful notes, no inbox clutter.</h2></div><form id="newsletter-form"><label class="sr-only" for="newsletter-email">Email address</label><input id="newsletter-email" type="email" placeholder="Email address" required><button class="btn btn-primary" type="submit">Join the list</button></form></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html"><span>NOVA</span><small>Goods for motion</small></a><p>Considered essentials for everyday movement.</p><nav aria-label="Footer navigation"><a href="#products">Shop</a><a href="profile.html">Account</a><a href="mailto:support@novashop.example">Support</a></nav><small>© 2026 Nova Shop. Portfolio storefront.</small></footer>
+
+  <aside id="cart-drawer" class="cart-drawer hidden" aria-hidden="true" aria-label="Shopping bag"><div class="cart-drawer-panel"><div class="drawer-header"><div><p class="eyebrow">Your selection</p><h2>Shopping bag</h2></div><button id="drawer-close" class="icon-button" type="button" aria-label="Close shopping bag">×</button></div><div id="drawer-items" class="drawer-items"></div><div class="drawer-summary"><div><span>Subtotal</span><strong id="drawer-total">$0.00</strong></div><p>Taxes calculated at checkout. Free shipping over $75.</p></div><button id="drawer-checkout" class="btn btn-primary btn-full" type="button">Checkout securely</button></div></aside>
+  <div id="quick-view-modal" class="overlay hidden" aria-hidden="true" role="dialog" aria-modal="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

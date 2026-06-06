@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Shop | Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-analytics">
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <header class="site-header">
+    <div class="brand-group">
+      <a href="index.html" class="brand">Nova Shop</a>
+      <p class="tagline">Premium streetwear and active essentials.</p>
+    </div>
+    <nav class="site-nav">
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button id="cart-toggle" class="cart-button" aria-label="Open cart drawer">Cart <span id="cart-count">0</span></button>
+      <button id="auth-toggle" class="btn btn-tertiary">Sign in</button>
+    </div>
+  </header>
+
+  <main class="analytics-page">
+    <section class="section-heading-wrapper">
+      <div>
+        <p class="section-label">Insights</p>
+        <h1>Real-time performance and shopper behavior.</h1>
+      </div>
+      <div class="metric-pill">Updated live</div>
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="dashboard-card">
+        <h3>Daily revenue</h3>
+        <p id="analytics-revenue">$0.00</p>
+      </article>
+      <article class="dashboard-card">
+        <h3>Conversion rate</h3>
+        <p id="analytics-conversion">0%</p>
+      </article>
+      <article class="dashboard-card">
+        <h3>Average order</h3>
+        <p id="analytics-average">$0.00</p>
+      </article>
+    </section>
+
+    <section class="report-panel">
+      <div class="section-heading-wrapper">
+        <div>
+          <p class="section-label">Top categories</p>
+          <h2>What shoppers are buying.</h2>
+        </div>
+      </div>
+      <div id="analytics-category-list" class="analytics-list"></div>
+    </section>
+
+    <section class="report-panel">
+      <div class="section-heading-wrapper">
+        <div>
+          <p class="section-label">Traffic sources</p>
+          <h2>Where visitors are coming from.</h2>
+        </div>
+      </div>
+      <div id="analytics-sources" class="analytics-list"></div>
+    </section>
+  </main>
+
+  <aside id="cart-drawer" class="cart-drawer hidden" aria-hidden="true">
+    <div class="cart-drawer-panel">
+      <div class="drawer-header">
+        <h2>Your cart</h2>
+        <button id="drawer-close" class="close-cart" aria-label="Close cart drawer">×</button>
+      </div>
+      <div id="drawer-items" class="drawer-items"></div>
+      <div class="drawer-summary">
+        <div>
+          <p>Subtotal</p>
+          <p id="drawer-total">$0.00</p>
+        </div>
+        <p class="delivery-hint">Free shipping on orders over $75.</p>
+      </div>
+      <button id="drawer-checkout" class="btn btn-primary btn-full">Continue to checkout</button>
+    </div>
+  </aside>
+
+  <div id="auth-modal" class="overlay hidden" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="auth-panel">
+      <button id="auth-close" class="close-cart" aria-label="Close authentication">×</button>
+      <div class="auth-content">
+        <div class="auth-copy">
+          <span class="eyebrow">Member access</span>
+          <h2>Sign in or create an account</h2>
+          <p>Save your favorites, review history, and access your profile anywhere.</p>
+        </div>
+        <form id="auth-form" class="auth-form">
+          <div class="form-group">
+            <label for="auth-email">Email</label>
+            <input id="auth-email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="auth-password">Password</label>
+            <input id="auth-password" type="password" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Sign in</button>
+          <button type="button" id="switch-auth-mode" class="btn btn-secondary btn-full">Create account</button>
+          <p class="auth-note">Use <strong>admin@nova.com / admin123</strong> for admin access.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
